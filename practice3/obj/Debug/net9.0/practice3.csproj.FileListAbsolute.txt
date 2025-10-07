@@ -1,0 +1,15 @@
+/home/user/code/proga3/practice3/bin/Debug/net9.0/practice3
+/home/user/code/proga3/practice3/bin/Debug/net9.0/practice3.deps.json
+/home/user/code/proga3/practice3/bin/Debug/net9.0/practice3.runtimeconfig.json
+/home/user/code/proga3/practice3/bin/Debug/net9.0/practice3.dll
+/home/user/code/proga3/practice3/bin/Debug/net9.0/practice3.pdb
+/home/user/code/proga3/practice3/obj/Debug/net9.0/practice3.GeneratedMSBuildEditorConfig.editorconfig
+/home/user/code/proga3/practice3/obj/Debug/net9.0/practice3.AssemblyInfoInputs.cache
+/home/user/code/proga3/practice3/obj/Debug/net9.0/practice3.AssemblyInfo.cs
+/home/user/code/proga3/practice3/obj/Debug/net9.0/practice3.csproj.CoreCompileInputs.cache
+/home/user/code/proga3/practice3/obj/Debug/net9.0/practice3.sourcelink.json
+/home/user/code/proga3/practice3/obj/Debug/net9.0/practice3.dll
+/home/user/code/proga3/practice3/obj/Debug/net9.0/refint/practice3.dll
+/home/user/code/proga3/practice3/obj/Debug/net9.0/practice3.pdb
+/home/user/code/proga3/practice3/obj/Debug/net9.0/practice3.genruntimeconfig.cache
+/home/user/code/proga3/practice3/obj/Debug/net9.0/ref/practice3.dll
