@@ -2,7 +2,7 @@ using System;
 using System.Collections;
 using System.Diagnostics;
 using Microsoft.VisualBasic;
-namespace Tasks
+namespace Task1
 {
     class Task1
     {
@@ -50,7 +50,7 @@ namespace Tasks
             Console.WriteLine($"Количество элементов: {list.Count}");
             Print(list);
             return list;
-        }
+        } 
         private static int Task1e(ArrayList list)
         {
             Console.Write("Введите элемент, который хотите найти: ");
@@ -70,6 +70,14 @@ namespace Tasks
             }
             return -1;
         }
+        /* Очевидно что для задания 1e легче было использовать метод IndexOf, но из-за того,
+           что мы не можем считать object с помощью ReadLine было решено обойтись без него.
+           Иначе Task1e выглядит так:
+           static int Task1e(ArrayList list, object obj)
+           {
+                return list.IndexOf(obj);
+           }
+        */
         public static void FullTask()
         {
             ArrayList list;
@@ -92,16 +100,8 @@ namespace Tasks
             Console.WriteLine("Задание 1d выполнено. Итог:");
             list = Task1d(list);
 
-            
+
             i = Task1e(list);
-            /* Очевидно что для задания 1e легче было использовать метод IndexOf, но из-за того,
-               что мы не можем считать object с помощью ReadLine было решено обойтись без него.
-               Иначе Task1e выглядит так:
-               static int Task1e(ArrayList list, object obj)
-               {
-                   return list.IndexOf(obj);
-               }
-            */
             if (i == -1)
             {
                 Console.WriteLine("Такого элемента нет в списке");
